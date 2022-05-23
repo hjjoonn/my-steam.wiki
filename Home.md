@@ -1,3 +1,3 @@
 
-Welcome to the my-steam wiki!
+스팀을 모티브로 만든 게임 거래 서비스 서버 토이 프로젝트
 
